@@ -16,19 +16,6 @@
 
 <resources>
 
-    <style name="DialerSettingsLight" parent="SettingsLight">
-        <!-- Action bar.-->
-        <item name="android:windowBackground">@color/dialer_background_color</item>
-        <item name="android:actionModeBackground">@color/dialer_background_color</item>
-        <!-- Navigation bar.-->
-        <item name="android:navigationBarColor">@color/dialer_background_color</item>
-        <item name="android:navigationBarDividerColor">@color/dialer_divider_color</item>
-        <item name="android:colorAccent">@color/dialer_theme_color</item>
-        <item name="android:dialogTheme">@style/DialerAlertDialogTheme</item>
-        <item name="android:switchStyle">@style/TelephonySwitch</item>
-        <item name="switchStyle">@style/TelephonySwitch</item>
-    </style>
-
     <style name="EmergencyInfoNameTextAppearance"
            parent="@android:style/TextAppearance.Material.Subhead">
         <item name="android:textColor">@android:color/white</item>

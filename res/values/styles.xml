@@ -202,18 +202,8 @@
         <item name="android:showText">false</item>
     </style>
 
-    <style name="DialerSettingsLight" parent="SettingsLight">
-        <!-- Action bar.-->
-        <item name="android:windowBackground">@color/dialer_background_color</item>
-        <item name="android:actionModeBackground">@color/dialer_background_color</item>
-        <item name="android:windowLightStatusBar">true</item>
-        <!-- Navigation bar.-->
-        <item name="android:navigationBarColor">@color/dialer_background_color</item>
-        <item name="android:navigationBarDividerColor">@color/dialer_divider_color</item>
-        <item name="android:windowLightNavigationBar">true</item>
-        <item name="android:colorAccent">@color/dialer_theme_color</item>
-        <item name="android:dialogTheme">@style/DialerAlertDialogTheme</item>
-        <item name="android:homeAsUpIndicator">@drawable/ic_back_arrow</item>
+    <style name="DialerSettingsLight" parent="Theme.Lightning.Settings">
+        <item name="switchStyle">@style/TelephonySwitch</item>
     </style>
 
     <style name="DialerAlertDialogTheme"
