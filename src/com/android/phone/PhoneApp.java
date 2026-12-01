@@ -19,6 +19,7 @@ package com.android.phone;
 import android.app.Application;
 import android.os.UserHandle;
 
+import com.android.phone.settings.LightningSettingsStyle;
 import com.android.services.telephony.TelecomAccountRegistry;
 
 /**
@@ -32,6 +33,7 @@ public class PhoneApp extends Application {
 
     @Override
     public void onCreate() {
+        LightningSettingsStyle.register(this);
         if (UserHandle.myUserId() == 0) {
             // We are running as the primary user, so should bring up the
             // global phone state.
