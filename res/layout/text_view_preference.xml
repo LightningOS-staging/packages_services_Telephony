@@ -14,12 +14,30 @@
   ~ See the License for the specific language governing permissions and
   ~ limitations under the License
   -->
-<TextView xmlns:android="http://schemas.android.com/apk/res/android"
-  android:id="@+id/text"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
   android:layout_width="match_parent"
   android:layout_height="wrap_content"
-  android:padding="16dp"
-  android:fontFamily="sans-serif"
-  android:linksClickable="true"
-  android:singleLine="false"/>
+  android:paddingStart="@dimen/lightning_screen_margin"
+  android:paddingEnd="@dimen/lightning_screen_margin">
 
+  <LinearLayout
+    android:id="@id/lightning_row"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/lightning_row_single"
+    android:paddingStart="20dp"
+    android:paddingTop="16dp"
+    android:paddingEnd="20dp"
+    android:paddingBottom="16dp">
+
+    <TextView
+      android:id="@+id/text"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:fontFamily="sans-serif"
+      android:linksClickable="true"
+      android:singleLine="false"
+      android:textColor="@color/lightning_on_surface_variant"
+      android:textSize="14sp"/>
+  </LinearLayout>
+</FrameLayout>
